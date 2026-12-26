@@ -1,0 +1,11 @@
+pinewood-news 1
+version 2026.12.25
+date 2026-12-25
+manifest 616ae8a2e2b8f419835b51e812ba3c9ea4024b243bd68084978c8c04f23eeb04 https://github.com/premedicated/pinewood-and-moss-download/releases/download/update-2026.12.25/files.gz
+note Close the shop and build in peace whenever you like.
+note Moss grows thicker, and there are ivy and snow brushes.
+note Evening sunbeams come through the window.
+note A modern computer on the counter.
+note Put an order aside and come back to it later.
+note It runs smoother, most of all on smaller PCs.
+note Lots of fixes.
