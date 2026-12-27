@@ -2,7 +2,7 @@ pinewood-news 1
 version 2026.12.25
 date 2026-12-25
 manifest 616ae8a2e2b8f419835b51e812ba3c9ea4024b243bd68084978c8c04f23eeb04 https://github.com/premedicated/pinewood-and-moss-download/releases/download/update-2026.12.25/files.gz
-launcher 1 8bb45a63bc746f3597006eef1fd675dcc62c519a3feb7db6de80a7c1c162163a https://github.com/premedicated/pinewood-and-moss-download/releases/download/launcher-1/Pinewood-and-Moss-Launcher.exe
+launcher 2 8a3c37534361aa1b5ea19eea97c326f8352eaa29ae006c1195003f4ecfa30dfe https://github.com/premedicated/pinewood-and-moss-download/releases/download/launcher-2/Pinewood-and-Moss-Launcher.exe
 note Close the shop and build in peace whenever you like.
 note Moss grows thicker, and there are ivy and snow brushes.
 note Evening sunbeams come through the window.
